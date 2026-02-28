@@ -1,225 +1,206 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2022.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'}
-    span.s1 {font: 12.0px Helvetica}
-    span.s2 {font: 12.0px 'Apple Color Emoji'}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>GastoGenius Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { -webkit-tap-highlight-color: transparent; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .ios-input { background: #1c1c1e; border: 1px solid #38383a; color: white; border-radius: 12px; }
+        .btn-gradient { background: linear-gradient(135deg, #007aff, #5856d6); transition: transform 0.1s; }
+        .btn-gradient:active { transform: scale(0.96); }
+    </style>
 </head>
-<body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="es"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;GastoGenius Pro&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.jsdelivr.net/npm/chart.js"&gt;&lt;/script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>body { -webkit-tap-highlight-color: transparent; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab-content { display: none; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab-content.active { display: block; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.ios-input { background: #1c1c1e; border: 1px solid #38383a; color: white; border-radius: 12px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.btn-gradient { background: linear-gradient(135deg, #007aff, #5856d6); transition: transform 0.1s; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.btn-gradient:active { transform: scale(0.96); }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body class="bg-[#000000] text-white min-h-screen pb-24"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="p-6 pt-12"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 id="tab-title" class="text-3xl font-bold tracking-tight"&gt;Registro&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-gray-400 text-sm" id="current-date"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;main id="registro" class="tab-content active px-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="glass rounded-2xl p-6 mb-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2"&gt;¿En qué gastaste?&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;textarea id="gasto-input" rows="3" class="w-full ios-input p-4 text-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Ej: 150 pesos en unos tacos y un refresco..."&gt;&lt;/textarea&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="btn-enviar" class="w-full btn-gradient py-4 rounded-xl font-bold mt-4 text-lg shadow-lg"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;span id="btn-text"&gt;Registrar Gasto&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;i id="btn-loader" class="fas fa-circle-notch fa-spin hidden"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="status-msg" class="hidden glass border-blue-500/30 p-4 rounded-xl text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-blue-400 text-sm"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;main id="reporte" class="tab-content px-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="loading-report" class="flex flex-col items-center justify-center py-20 hidden"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-circle-notch fa-spin text-3xl text-blue-500 mb-4"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-gray-400"&gt;Consultando con Google Sheets...&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="report-data"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="glass rounded-2xl p-6 mb-6 text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-400 text-sm uppercase tracking-widest mb-1"&gt;Total del Mes&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 id="total-mes" class="text-4xl font-black text-white"&gt;$0.00&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="glass rounded-2xl p-4 mb-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;canvas id="expensesChart" height="250"&gt;&lt;/canvas&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-lg font-bold mb-4 px-2"&gt;Últimos Movimientos&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="lista-gastos" class="space-y-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav class="fixed bottom-0 left-0 right-0 bg-[#121212]/80 backdrop-blur-xl border-t border-white/10 px-12 py-4 flex justify-between items-center z-50"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="switchTab('registro')" class="nav-btn text-blue-500 flex flex-col items-center gap-1" id="nav-reg"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-plus-circle text-2xl"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-[10px] font-medium uppercase"&gt;Registro&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="switchTab('reporte')" class="nav-btn text-gray-500 flex flex-col items-center gap-1" id="nav-rep"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-chart-pie text-2xl"&gt;&lt;/i&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-[10px] font-medium uppercase"&gt;Reporte&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>// --- CONFIGURACIÓN ---</p>
-<p class="p3"><span class="s1"><span class="Apple-converted-space">        </span>const WEB_APP_URL = "</span>https://script.google.com/macros/s/AKfycbzzTimwzGGALc8pBhvl3vNGQ1v2nP3svp6NQ7vVxStecQTPrj7f2pCbN5RzqwXEW44jsQ/exec<span class="s1">"; // &lt;--- PEGA AQUÍ TU URL DE APPS SCRIPT</span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>let myChart = null;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('current-date').innerText = new Date().toLocaleDateString('es-MX', { weekday: 'long', day: 'numeric', month: 'long' });</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Cambiar de Pestaña</p>
-<p class="p1"><span class="Apple-converted-space">        </span>async function switchTab(tabId) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-content').forEach(t =&gt; t.classList.remove('active'));</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(tabId).classList.add('active');</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('tab-title').innerText = tabId === 'registro' ? 'Registro' : 'Resumen Mensual';</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Estilos de botones</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('nav-reg').classList.toggle('text-blue-500', tabId === 'registro');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('nav-reg').classList.toggle('text-gray-500', tabId === 'registro');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('nav-rep').classList.toggle('text-blue-500', tabId === 'reporte');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('nav-rep').classList.toggle('text-gray-500', tabId === 'reporte');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (tabId === 'reporte') {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>await cargarReporte();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Registrar Gasto</p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('btn-enviar').addEventListener('click', async () =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const input = document.getElementById('gasto-input');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const btnText = document.getElementById('btn-text');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const btnLoader = document.getElementById('btn-loader');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const statusMsg = document.getElementById('status-msg');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (!input.value.trim()) return;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// UI Loading</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btnText.classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btnLoader.classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>input.disabled = true;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const res = await fetch(WEB_APP_URL, {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>method: 'POST',</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>body: JSON.stringify({ texto: input.value })</p>
-<p class="p1"><span class="Apple-converted-space">                </span>});</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const data = await res.json();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (data.status === 'ok') {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>statusMsg.innerHTML = `&lt;p class="text-green-400"&gt;<span class="s2">✅</span> Registrado: ${data.gasto.descripcion} ($${data.gasto.monto})&lt;/p&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>input.value = '';</p>
-<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>statusMsg.innerHTML = `&lt;p class="text-red-400"&gt;<span class="s2">❌</span> Error al procesar&lt;/p&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} catch (e) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>statusMsg.innerHTML = `&lt;p class="text-red-400"&gt;<span class="s2">❌</span> Error de conexión&lt;/p&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>statusMsg.classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btnText.classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btnLoader.classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>input.disabled = false;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; statusMsg.classList.add('hidden'), 5000);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Cargar Reporte</p>
-<p class="p1"><span class="Apple-converted-space">        </span>async function cargarReporte() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const listEl = document.getElementById('lista-gastos');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const totalEl = document.getElementById('total-mes');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const loader = document.getElementById('loading-report');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const reportData = document.getElementById('report-data');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>loader.classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>reportData.classList.add('hidden');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const res = await fetch(WEB_APP_URL);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const gastos = await res.json();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>let total = 0;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>let cats = {};</p>
-<p class="p1"><span class="Apple-converted-space">                </span>listEl.innerHTML = '';</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>gastos.reverse().forEach(g =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>total += parseFloat(g.monto);</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>cats[g.categoria] = (cats[g.categoria] || 0) + parseFloat(g.monto);</p>
-<p class="p2"><span class="Apple-converted-space">                    </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>listEl.innerHTML += `</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="glass flex justify-between items-center p-4 rounded-xl border-l-4 border-blue-500"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="font-bold text-sm"&gt;${g.descripcion}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-[10px] text-gray-500 uppercase"&gt;${g.categoria}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="font-black"&gt;$${parseFloat(g.monto).toLocaleString()}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>totalEl.innerText = `$${total.toLocaleString('es-MX', {minimumFractionDigits: 2})}`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>actualizarGrafica(cats);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>reportData.classList.remove('hidden');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>} catch (e) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>listEl.innerHTML = '&lt;p class="text-center text-red-500"&gt;Error al cargar datos.&lt;/p&gt;';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>loader.classList.add('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function actualizarGrafica(datosCats) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const ctx = document.getElementById('expensesChart').getContext('2d');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (myChart) myChart.destroy();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>myChart = new Chart(ctx, {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>type: 'doughnut',</p>
-<p class="p1"><span class="Apple-converted-space">                </span>data: {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>labels: Object.keys(datosCats),</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>datasets: [{</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>data: Object.values(datosCats),</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>backgroundColor: ['#007aff', '#5856d6', '#ff2d55', '#ff9500', '#ffcc00', '#34c759', '#af52de'],</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>borderWidth: 0,</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>hoverOffset: 10</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>}]</p>
-<p class="p1"><span class="Apple-converted-space">                </span>},</p>
-<p class="p1"><span class="Apple-converted-space">                </span>options: {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>plugins: {</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>legend: { position: 'bottom', labels: { color: 'white', font: { size: 10 } } }</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>cutout: '70%'</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+<body class="bg-[#000000] text-white min-h-screen pb-24">
+
+    <header class="p-6 pt-12">
+        <h1 id="tab-title" class="text-3xl font-bold tracking-tight">Registro</h1>
+        <p class="text-gray-400 text-sm" id="current-date"></p>
+    </header>
+
+    <main id="registro" class="tab-content active px-6">
+        <div class="glass rounded-2xl p-6 mb-6">
+            <label class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">¿En qué gastaste?</label>
+            <textarea id="gasto-input" rows="3" class="w-full ios-input p-4 text-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Ej: 150 pesos en unos tacos y un refresco..."></textarea>
+            <button id="btn-enviar" class="w-full btn-gradient py-4 rounded-xl font-bold mt-4 text-lg shadow-lg">
+                <span id="btn-text">Registrar Gasto</span>
+                <i id="btn-loader" class="fas fa-circle-notch fa-spin hidden"></i>
+            </button>
+        </div>
+        
+        <div id="status-msg" class="hidden glass border-blue-500/30 p-4 rounded-xl text-center">
+            <p class="text-blue-400 text-sm"></p>
+        </div>
+    </main>
+
+    <main id="reporte" class="tab-content px-6">
+        <div id="loading-report" class="flex flex-col items-center justify-center py-20 hidden">
+            <i class="fas fa-circle-notch fa-spin text-3xl text-blue-500 mb-4"></i>
+            <p class="text-gray-400">Consultando con Google Sheets...</p>
+        </div>
+
+        <div id="report-data">
+            <div class="glass rounded-2xl p-6 mb-6 text-center">
+                <p class="text-gray-400 text-sm uppercase tracking-widest mb-1">Total del Mes</p>
+                <h2 id="total-mes" class="text-4xl font-black text-white">$0.00</h2>
+            </div>
+
+            <div class="glass rounded-2xl p-4 mb-6">
+                <canvas id="expensesChart" height="250"></canvas>
+            </div>
+
+            <h3 class="text-lg font-bold mb-4 px-2">Últimos Movimientos</h3>
+            <div id="lista-gastos" class="space-y-3">
+                </div>
+        </div>
+    </main>
+
+    <nav class="fixed bottom-0 left-0 right-0 bg-[#121212]/80 backdrop-blur-xl border-t border-white/10 px-12 py-4 flex justify-between items-center z-50">
+        <button onclick="switchTab('registro')" class="nav-btn text-blue-500 flex flex-col items-center gap-1" id="nav-reg">
+            <i class="fas fa-plus-circle text-2xl"></i>
+            <span class="text-[10px] font-medium uppercase">Registro</span>
+        </button>
+        <button onclick="switchTab('reporte')" class="nav-btn text-gray-500 flex flex-col items-center gap-1" id="nav-rep">
+            <i class="fas fa-chart-pie text-2xl"></i>
+            <span class="text-[10px] font-medium uppercase">Reporte</span>
+        </button>
+    </nav>
+
+    <script>
+        // --- CONFIGURACIÓN ---
+        const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzzTimwzGGALc8pBhvl3vNGQ1v2nP3svp6NQ7vVxStecQTPrj7f2pCbN5RzqwXEW44jsQ/exec"; // <--- PEGA AQUÍ TU URL DE APPS SCRIPT
+        let myChart = null;
+
+        document.getElementById('current-date').innerText = new Date().toLocaleDateString('es-MX', { weekday: 'long', day: 'numeric', month: 'long' });
+
+        // Cambiar de Pestaña
+        async function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            
+            document.getElementById('tab-title').innerText = tabId === 'registro' ? 'Registro' : 'Resumen Mensual';
+            
+            // Estilos de botones
+            document.getElementById('nav-reg').classList.toggle('text-blue-500', tabId === 'registro');
+            document.getElementById('nav-reg').classList.toggle('text-gray-500', tabId === 'registro');
+            document.getElementById('nav-rep').classList.toggle('text-blue-500', tabId === 'reporte');
+            document.getElementById('nav-rep').classList.toggle('text-gray-500', tabId === 'reporte');
+
+            if (tabId === 'reporte') {
+                await cargarReporte();
+            }
+        }
+
+        // Registrar Gasto
+        document.getElementById('btn-enviar').addEventListener('click', async () => {
+            const input = document.getElementById('gasto-input');
+            const btnText = document.getElementById('btn-text');
+            const btnLoader = document.getElementById('btn-loader');
+            const statusMsg = document.getElementById('status-msg');
+
+            if (!input.value.trim()) return;
+
+            // UI Loading
+            btnText.classList.add('hidden');
+            btnLoader.classList.remove('hidden');
+            input.disabled = true;
+
+            try {
+                const res = await fetch(WEB_APP_URL, {
+                    method: 'POST',
+                    body: JSON.stringify({ texto: input.value })
+                });
+                const data = await res.json();
+
+                if (data.status === 'ok') {
+                    statusMsg.innerHTML = `<p class="text-green-400">✅ Registrado: ${data.gasto.descripcion} ($${data.gasto.monto})</p>`;
+                    input.value = '';
+                } else {
+                    statusMsg.innerHTML = `<p class="text-red-400">❌ Error al procesar</p>`;
+                }
+            } catch (e) {
+                statusMsg.innerHTML = `<p class="text-red-400">❌ Error de conexión</p>`;
+            }
+
+            statusMsg.classList.remove('hidden');
+            btnText.classList.remove('hidden');
+            btnLoader.classList.add('hidden');
+            input.disabled = false;
+            setTimeout(() => statusMsg.classList.add('hidden'), 5000);
+        });
+
+        // Cargar Reporte
+        async function cargarReporte() {
+            const listEl = document.getElementById('lista-gastos');
+            const totalEl = document.getElementById('total-mes');
+            const loader = document.getElementById('loading-report');
+            const reportData = document.getElementById('report-data');
+
+            loader.classList.remove('hidden');
+            reportData.classList.add('hidden');
+
+            try {
+                const res = await fetch(WEB_APP_URL);
+                const gastos = await res.json();
+
+                let total = 0;
+                let cats = {};
+                listEl.innerHTML = '';
+
+                gastos.reverse().forEach(g => {
+                    total += parseFloat(g.monto);
+                    cats[g.categoria] = (cats[g.categoria] || 0) + parseFloat(g.monto);
+                    
+                    listEl.innerHTML += `
+                        <div class="glass flex justify-between items-center p-4 rounded-xl border-l-4 border-blue-500">
+                            <div>
+                                <p class="font-bold text-sm">${g.descripcion}</p>
+                                <p class="text-[10px] text-gray-500 uppercase">${g.categoria}</p>
+                            </div>
+                            <p class="font-black">$${parseFloat(g.monto).toLocaleString()}</p>
+                        </div>
+                    `;
+                });
+
+                totalEl.innerText = `$${total.toLocaleString('es-MX', {minimumFractionDigits: 2})}`;
+                actualizarGrafica(cats);
+                reportData.classList.remove('hidden');
+
+            } catch (e) {
+                listEl.innerHTML = '<p class="text-center text-red-500">Error al cargar datos.</p>';
+            }
+            loader.classList.add('hidden');
+        }
+
+        function actualizarGrafica(datosCats) {
+            const ctx = document.getElementById('expensesChart').getContext('2d');
+            if (myChart) myChart.destroy();
+
+            myChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: Object.keys(datosCats),
+                    datasets: [{
+                        data: Object.values(datosCats),
+                        backgroundColor: ['#007aff', '#5856d6', '#ff2d55', '#ff9500', '#ffcc00', '#34c759', '#af52de'],
+                        borderWidth: 0,
+                        hoverOffset: 10
+                    }]
+                },
+                options: {
+                    plugins: {
+                        legend: { position: 'bottom', labels: { color: 'white', font: { size: 10 } } }
+                    },
+                    cutout: '70%'
+                }
+            });
+        }
+    </script>
 </body>
 </html>
